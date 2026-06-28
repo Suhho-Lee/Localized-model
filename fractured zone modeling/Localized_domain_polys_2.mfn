@@ -1,0 +1,24 @@
+# MF2K NAME file
+#
+# MODFLOW NWT
+# Output Files
+LIST               1   Localized_domain_polys_2.out
+DATA(BINARY)       2   Localized_domain_polys_2.hed
+DATA(BINARY)       40  Localized_domain_polys_2.ccf
+LMT6               3   Localized_domain_polys_2.lmt
+#
+# Obs-Sen-Pes Process Input Files
+GBOB               11  Localized_domain_polys_2.gbob
+#
+# Obs Process Output File(s)
+DATA               12  Localized_domain_polys_2._os
+#
+# Global Input Files
+DIS                4   Localized_domain_polys_2.dis
+#
+# Flow Process Input Files
+BAS6               7   Localized_domain_polys_2.ba6
+UPW                8   Localized_domain_polys_2.upw
+OC                 9   Localized_domain_polys_2.oc
+GHB                13  Localized_domain_polys_2.ghb
+NWT                10  Localized_domain_polys_2.nwt
